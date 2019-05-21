@@ -16,6 +16,8 @@ In the first phase, there are 3 systems that the users will interact with:
 
 In the first phase, the two apps are Android based only. Also, initially Administrators will only use Firebase to interact with the system. Future phases will have a separate application for the Administrator.
 
+![Systems](https://user-images.githubusercontent.com/513204/58060711-9d60c900-7b40-11e9-806e-95a79548e2ad.jpg)
+
 ## Use Cases
 
 1. As a Customer, I can register myself in the Customer App
