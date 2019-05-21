@@ -1,4 +1,4 @@
-# Najaf Mall Requirements
+# Najaf Mall Requirements - Phase 1
 
 This document describes the requirements for the first phase only of the Najaf Mall system. 
 
