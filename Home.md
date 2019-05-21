@@ -14,6 +14,8 @@ In the first phase, there are 3 systems that the users will interact with:
 1. Seller App
 1. Firebase (to be used by Administrator)
 
+https://user-images.githubusercontent.com/513204/58060499-a1d8b200-7b3f-11e9-8241-2a8949f953d6.jpg
+
 In the first phase, the two apps are Android based only. Also, initially Administrators will only use Firebase to interact with the system. Future phases will have a separate application for the Administrator.
 
 ## Use Cases
