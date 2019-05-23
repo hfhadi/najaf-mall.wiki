@@ -22,6 +22,7 @@ In the first phase, the two apps are Android based only. Also, initially Adminis
 
 1. As a Customer, I can register myself in the Customer App (using Phone number)
 1. As a Customer, I can display my own QR code to the Seller
+1. As a Customer, I can see my points
 1. As a Seller, I can login to the Seller App
 1. As a Seller, I can enter a transaction by reading customer’s QR code
 1. As a Seller, I can view all transactions that I entered today
