@@ -86,7 +86,7 @@ In Firebase:
 1. The Administrator can see a list of transactions from all stores in any time period.
 1. ??? more details required here.
 
-## As an administrator, I can push a notification to all customers using the Customer App
+### As an administrator, I can push a notification to all customers using the Customer App
 
 Precondition: Administrator is logged in to Firebase
 1. ??? Provide details here ???
