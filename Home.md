@@ -74,7 +74,7 @@ In Firebase:
 1. The Administrator can see a list of transactions from all stores in any time period.
 1. The information may not be presented in the best way for reading. The Administrator portal will address this issue in future phases.
 
-### As an administrator, I can push a notification to all customers using the Customer App
+### As an Administrator, I can push a notification to all customers using the Customer App
 
 Precondition: Administrator is logged in to Firebase
 
@@ -85,11 +85,14 @@ Precondition: Administrator is logged in to Firebase
 
 ### As a Customer Service, I can reset a specific Customer points.
 
-Precondition: Customer Service is logged in to Firebase
+Precondition: Customer Service is logged in to Customer Service
 
-Warning: 
-1. Administrator identify the customer in Firebase.
-1. Administrator 
+Precondition: Customer Service is logged in to the Seller App.
+
+In the Seller App:
+1. Customer Service goes to the main page (Scanner Page).
+1. Customer Service scans the QR Code displayed by the Customer in the Customer App.
+1. Customer Service clicks "Submit"
 
 ## Data Flow
 
