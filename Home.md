@@ -2,6 +2,11 @@
 
 This document describes the requirements for the first phase only of the Najaf Mall system. 
 
+Future phases will include the following work
+1. iOS
+1. Administrator App
+1. Layout Enhancements to Customer/Seller Apps.
+
 ## User Types
 1. Customer
 1. Seller
