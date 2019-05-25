@@ -13,27 +13,20 @@ Future phases will include the following work
 1. Customer Service
 1. Administrator
 
+
 ## Apps and Sub Systems
 
-In the first phase, there are 3 sub-systems that the different type of users will interact with:
+In the first phase, there are 4 sub-systems that different type of users will interact with:
 1. Customer App
 1. Seller App
+1. Customer Service App
 1. Firebase (to be used by Administrator) in Phase 1.
 
-In the first phase, the two apps are Android based only. Also, initially Administrators will only use Firebase to interact with the system. Future phases will have a separate application for the Administrator.
+In the first phase, the three apps are Android based only. Also, initially Administrators will only use Firebase to interact with the system. Future phases will have a separate application for the Administrator.
 
 ![Systems](https://user-images.githubusercontent.com/513204/58060711-9d60c900-7b40-11e9-806e-95a79548e2ad.jpg)
 
 ## Use Cases
-
-1. As a Customer, I can register myself in the Customer App (using Phone number)
-1. As a Customer, I can display my own QR code to the Seller
-1. As a Customer, I can see my points
-1. As a Seller, I can login to the Seller App
-1. As a Seller, I can enter a transaction by reading customer’s QR code
-1. As a Seller, I can view all transactions that I entered today
-1. As an administrator, I can view all transactions
-1. As an administrator, I can push a notification to all customers using the Customer App
 
 ![](https://user-images.githubusercontent.com/513204/58060499-a1d8b200-7b3f-11e9-8241-2a8949f953d6.jpg)
 
@@ -42,10 +35,9 @@ In the first phase, the two apps are Android based only. Also, initially Adminis
 Precondition: Customer App is installed in Customer phone (Android)
 
 Steps:
-1. Customer selects **Register**.
 1. Customer enters _phone number_ and _name_, and clicks Register.
 1. In the App, the Customer is presented with a page requiring _verification number_.
-1. In the Phone, Customer receives a notification on his/her phone with a _verification number_.
+1. Customer receives a notification on his/her phone with a _verification number_.
 1. The Customer App receives the _verification number_ and logs in the Customer and redirect to the main page which has the QR code.
 
 ### As a Customer, I can display my own QR code to the Seller
