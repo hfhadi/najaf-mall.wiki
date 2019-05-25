@@ -93,6 +93,7 @@ In the Seller App:
 1. Customer Service goes to the main page (Scanner Page).
 1. Customer Service scans the QR Code displayed by the Customer in the Customer App.
 1. Customer Service clicks "Submit"
+1. (Outside this system) Customer Service gives a receipt to the customer indicating the redeemed amount.
 
 ## Data Flow
 
