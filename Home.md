@@ -1,6 +1,5 @@
 # DRAFT - Najaf Mall Requirements - Phase 1
-### Prepared by: Haydar Hadi, Salam Al-Kishmeri
-### Prepared for: Amer
+#### Prepared by: Haydar Hadi, Salam Al-Kishmeri
 
 This document describes the requirements for the first phase only of the Najaf Mall system. 
 
