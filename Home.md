@@ -4,7 +4,7 @@ This document describes the requirements for the first phase only of the Najaf M
 
 Future phases will include the following work
 1. iOS
-1. Administrator App
+1. Administrator Portal
 1. Layout Enhancements to Customer/Seller Apps.
 
 ## User Types
@@ -14,10 +14,10 @@ Future phases will include the following work
 
 ## Apps and Sub Systems
 
-In the first phase, there are 3 systems that the users will interact with:
+In the first phase, there are 3 sub-systems that the different type of users will interact with:
 1. Customer App
 1. Seller App
-1. Firebase (to be used by Administrator)
+1. Firebase (to be used by Administrator) in Phase 1.
 
 In the first phase, the two apps are Android based only. Also, initially Administrators will only use Firebase to interact with the system. Future phases will have a separate application for the Administrator.
 
