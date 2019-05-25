@@ -100,8 +100,9 @@ In the Seller App:
 
 ## Wireframes
 
-![2019-05-25_14-07-09](https://user-images.githubusercontent.com/513204/58373102-84686700-7ef6-11e9-8a52-d98b0d7bca06.jpg)
+![2019-05-25_14-05-02](https://user-images.githubusercontent.com/513204/58373105-84686700-7ef6-11e9-8a8a-e90bc61b2a8e.jpg)
 
 ![2019-05-25_14-05-43](https://user-images.githubusercontent.com/513204/58373104-84686700-7ef6-11e9-975e-85a818a7a1ed.jpg)
 
-![2019-05-25_14-05-02](https://user-images.githubusercontent.com/513204/58373105-84686700-7ef6-11e9-8a8a-e90bc61b2a8e.jpg)
+![2019-05-25_14-07-09](https://user-images.githubusercontent.com/513204/58373102-84686700-7ef6-11e9-8a52-d98b0d7bca06.jpg)
+
