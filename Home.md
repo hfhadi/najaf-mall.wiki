@@ -51,7 +51,7 @@ Steps:
 
 Precondition: Seller is logged in to the Seller App.
 
-In the Seller App:
+Steps:
 1. In the Seller App goes to the main page (Scanner Page).
 1. The Seller scans the QR Code displayed by the Customer in the Customer App.
 1. The Seller enters: Transaction Num, Amount.
@@ -61,7 +61,7 @@ In the Seller App:
 
 Precondition: Seller is logged in to the Seller App.
 
-In the Seller App:
+Steps:
 1. The Seller selects "Today's Transactions"
 1. The Seller sees a list of transactions processed today.
 
@@ -69,7 +69,7 @@ In the Seller App:
 
 Precondition: None
 
-In Firebase:
+Steps, using Firebase:
 1. The Administrator logs in.
 1. The Administrator can see a list of transactions from all stores in any time period.
 1. The information may not be presented in the best way for reading. The Administrator portal will address this issue in future phases.
@@ -78,6 +78,7 @@ In Firebase:
 
 Precondition: Administrator is logged in to Firebase
 
+Steps, using Firebase:
 1. Administrator goes to "Cloud Message"
 1. Administrator enters the notification text.
 1. Administrator selects the time and the frequency for sending the notification.
@@ -87,10 +88,7 @@ Precondition: Administrator is logged in to Firebase
 
 Precondition: Customer Service is logged in to Customer Service
 
-Precondition: Customer Service is logged in to the Seller App.
-
-In the Seller App:
-1. Customer Service goes to the main page (Scanner Page).
+Steps:
 1. Customer Service scans the QR Code displayed by the Customer in the Customer App.
 1. Customer Service clicks "Submit"
 1. (Outside this system) Customer Service gives a receipt to the customer indicating the redeemed amount.
