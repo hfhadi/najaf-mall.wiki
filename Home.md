@@ -84,7 +84,7 @@ Steps, using Firebase:
 1. Administrator selects the time and the frequency for sending the notification.
 1. Administrator can't select specific number to send notification.
 
-### As a Customer Service, I can reset a specific Customer points.
+### As a Customer Service, I can redeem a specific Customer points.
 
 Precondition: Customer Service is logged in to Customer Service
 
