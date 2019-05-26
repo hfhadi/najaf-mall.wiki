@@ -24,7 +24,7 @@ In the first phase, there are 4 sub-systems that different type of users will in
 In the first phase, the three apps are Android based only. Also, initially Administrators will only use Firebase to interact with the system. Future phases will have a separate application for the Administrator.
 
 
-![2019-05-25_14-04-181](https://user-images.githubusercontent.com/513204/58373107-8500fd80-7ef6-11e9-80ae-ece005ad3f04.jpg)
+![2019-05-26_16-15-20](https://user-images.githubusercontent.com/513204/58386716-9f5bd980-7fd1-11e9-8be9-1f98fabfd32b.jpg)
 
 ## Use Cases
 
