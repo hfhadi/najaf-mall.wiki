@@ -47,7 +47,7 @@ Steps:
 1. The Customer App displays the QR Code.
 1. The Customer shows the QR Code to the seller to be scanned.
 
-### As a Customer, I can view my current balance of points.
+### As a Customer, I can view my current accumulated points.
 
 Precondition: Customer is registered.
 
