@@ -26,7 +26,7 @@ In the first phase, the three apps are Android based only. Also, initially Admin
 
 ![2019-05-26_16-15-20](https://user-images.githubusercontent.com/513204/58386716-9f5bd980-7fd1-11e9-8be9-1f98fabfd32b.jpg)
 
-`![Use Cases](http://www.plantuml.com/plantuml/png/RO_FJiCm3CRlUGhVM0zz0uGs2bSqki7TIjmsKffKiIiqeRqxDIFJndQqzVtvVMiMp3AFmGJg12H1zlqWu7mcApv5OmnQIHcQcIMDbF_E7OLmFZPkzAfK3yO-47mmDSZ4y6sA4Uhw2LOjzPw5SlNl_-dfQ-d8cQB0CmQCbY1ri4q-2bV6d1IR462VCJB-qd45ZtLT-fTmHpIUKOjPDGNu5BDF3WyFV1jLP1TJfZdR0PcMAG1mJVtYUGfuWFSMckIeKiLgPp7g1wE3roYKeILBVX9jA0N7wmeUD5xDjBYsUhybyPstg70NCsyXTD4TYrOSpPgYcyVm0m00)`
+![](http://www.plantuml.com/plantuml/png/RO_FJiCm3CRlUGhVM0zz0uGs2bSqki7TIjmsKffKiIiqeRqxDIFJndQqzVtvVMiMp3AFmGJg12H1zlqWu7mcApv5OmnQIHcQcIMDbF_E7OLmFZPkzAfK3yO-47mmDSZ4y6sA4Uhw2LOjzPw5SlNl_-dfQ-d8cQB0CmQCbY1ri4q-2bV6d1IR462VCJB-qd45ZtLT-fTmHpIUKOjPDGNu5BDF3WyFV1jLP1TJfZdR0PcMAG1mJVtYUGfuWFSMckIeKiLgPp7g1wE3roYKeILBVX9jA0N7wmeUD5xDjBYsUhybyPstg70NCsyXTD4TYrOSpPgYcyVm0m00)
 
 ## Use Cases
 
